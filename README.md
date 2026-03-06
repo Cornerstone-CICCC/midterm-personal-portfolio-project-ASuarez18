@@ -1,6 +1,6 @@
 # Mid Term - Personal Portfolio Website
 
-**Live Deployment Link:** [Insert Link Here]
+**Live Deployment Link:** [Alejandro Suarez Portfolio](https://alejandro-suarez.netlify.app/)
 
 ## Goal
 
